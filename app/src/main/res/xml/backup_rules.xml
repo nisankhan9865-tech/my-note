@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    IMPORTANT: This file should be configured to include and exclude specific files and directories
+    that are important to your app's backup and restore operations.
+
+    The included files and directories are backed up to Google Drive, and are restored when the
+    user reinstalls the app on a new device. For more information, see:
+    https://developer.android.com/guide/topics/data/autobackup#ConfiguringAutoBackup
+-->
+<full-backup-content>
+    <!--
+        If you do not specify this element, the system will automatically backup all files in
+        your app's shared preferences and internal storage directories that are not excluded by
+        other rules. Many apps and games can use this default behavior and do not need to
+        provide a @xml/backup_rules.xml file.
+    -->
+</full-backup-content>
